@@ -1,0 +1,5 @@
+[Juan]: Hey Steve, my part of the work is done. I added the new English words, the UserValidator tests, and updated the README. Everything has been pushed to GitHub, and all 93 tests passed. Let me know if you can read this message so we can confirm the Messenger works between our computers.
+[Steve]: Hey Juan, I can read your message perfectly. We currently have a small case sensitivity bug but I will fix it. That should be all
+[Steve]: How was your Thanksgiving
+
+[Steve]: you have been HACKED
